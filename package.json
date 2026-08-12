@@ -1,0 +1,50 @@
+{
+  "name": "pi-plain-rpiv",
+  "version": "0.1.0",
+  "description": "Load @juicesharp/rpiv utility tools on demand in Pi",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "rpiv"
+  ],
+  "license": "MIT",
+  "author": "Yanek Yuk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yanekyuk/pi-plain-rpiv.git"
+  },
+  "homepage": "https://github.com/yanekyuk/pi-plain-rpiv#readme",
+  "bugs": {
+    "url": "https://github.com/yanekyuk/pi-plain-rpiv/issues"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "scripts": {
+    "test": "node --test --experimental-strip-types test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-ai": "^0.84.1",
+    "@earendil-works/pi-coding-agent": "^0.84.1",
+    "@types/node": "^22.19.7",
+    "typebox": "^1.1.38",
+    "typescript": "^5.9.3"
+  }
+}
